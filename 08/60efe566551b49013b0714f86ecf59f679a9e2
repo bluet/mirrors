@@ -1,0 +1,14 @@
+mirrors.d/mirror.eu.ossplanet.net.yml
+  h_093079bc0942b8 2,4-6,12-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0860efe566551b49013b0714f86ecf59f679a9e2",
+  "prompts": {},
+  "humans": {
+    "h_093079bc0942b8": {
+      "author": "BlueT - Matthew Lien - 練喆明 <BlueT@BlueT.org>"
+    }
+  }
+}
